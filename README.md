@@ -7,8 +7,7 @@
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
          alt="Buy Me a Coffee"
          width="120">
-  </a><br>
-  <sub>☕ All support goes to the Claude subscription and other costs that keep these projects going. Every coffee helps keep the updates coming. Thank you!</sub>
+  </a>
 </p>
 
 Blur5 lets you play the PC game *Blur* (Bizarre Creations, 2010) on a jailbroken PS5, using
